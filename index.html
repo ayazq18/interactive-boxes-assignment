@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOGO Pricing Interface</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1 class="title">YAY! It's BOGO</h1>
+      </div>
+
+      <div class="pricing-option" data-option="1">
+        <div class="pricing-header">
+          <div class="pricing-left-container">
+            <div class="radio-btn"></div>
+            <div class="pricing-left">
+              <div class="unit-info">
+                <span class="unit-text">1 Unit</span>
+                <span class="discount-badge">10% Off</span>
+              </div>
+              <div class="standard-text">Standard Price</div>
+            </div>
+          </div>
+          <div class="pricing-right">
+            <div class="current-price">$10.00 USD</div>
+            <div class="original-price">$24.00 USD</div>
+          </div>
+        </div>
+        <div class="expanded-content">
+          <div class="dropdown-row">
+            <span class="dropdown-label">Size</span>
+            <div class="dropdown-group">
+              <select class="dropdown">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+            </div>
+          </div>
+          <div class="dropdown-row">
+            <span class="dropdown-label">Colour</span>
+            <div class="dropdown-group">
+              <select class="dropdown">
+                <option>Black</option>
+                <option>White</option>
+                <option>Red</option>
+                <option>Blue</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pricing-option active" data-option="2">
+        <div class="popular-badge">MOST POPULAR</div>
+        <div class="pricing-header popular-pricing-header">
+          <div class="pricing-left-container">
+            <div class="radio-btn"></div>
+            <div class="pricing-left">
+              <div class="unit-info">
+                <span class="unit-text">2 Unit</span>
+                <span class="discount-badge">20% Off</span>
+              </div>
+            </div>
+          </div>
+          <div class="pricing-right">
+            <div class="current-price">$18.00 USD</div>
+            <div class="original-price">$24.00 USD</div>
+          </div>
+        </div>
+        <div class="expanded-content active">
+          <div class="dropdown-row-label-header">
+            <label>Size</label><label>Colour</label>
+          </div>
+
+          <div class="dropdown-row">
+            <span class="dropdown-label">#1</span>
+            <div class="dropdown-group">
+              <select class="dropdown size-dropdown">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+              <select class="dropdown color-dropdown">
+                <option>Black</option>
+                <option>White</option>
+                <option>Red</option>
+                <option>Blue</option>
+              </select>
+            </div>
+          </div>
+          <div class="dropdown-row">
+            <span class="dropdown-label">#2</span>
+            <div class="dropdown-group">
+              <select class="dropdown size-dropdown">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+
+              <select class="dropdown color-dropdown">
+                <option>Black</option>
+                <option>White</option>
+                <option>Red</option>
+                <option>Blue</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pricing-option" data-option="3">
+        <div class="pricing-header">
+          <div class="pricing-left-container">
+            <div class="radio-btn"></div>
+            <div class="pricing-left">
+              <div class="unit-info">
+                <span class="unit-text">3 Unit</span>
+                <span class="discount-badge">30% Off</span>
+              </div>
+              <div class="standard-text">Standard Price</div>
+            </div>
+          </div>
+          <div class="pricing-right">
+            <div class="current-price">$24.00 USD</div>
+            <div class="original-price">$24.00 USD</div>
+          </div>
+        </div>
+        <div class="expanded-content">
+          <div class="dropdown-row">
+            <span class="dropdown-label">#1</span>
+            <div class="dropdown-group">
+              <select class="dropdown size-dropdown">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+              <select class="dropdown color-dropdown">
+                <option>Black</option>
+                <option>White</option>
+                <option>Red</option>
+                <option>Blue</option>
+              </select>
+            </div>
+          </div>
+          <div class="dropdown-row">
+            <span class="dropdown-label">#2</span>
+            <div class="dropdown-group">
+              <select class="dropdown size-dropdown">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+              <select class="dropdown color-dropdown">
+                <option>Black</option>
+                <option>White</option>
+                <option>Red</option>
+                <option>Blue</option>
+              </select>
+            </div>
+          </div>
+          <div class="dropdown-row">
+            <span class="dropdown-label">#3</span>
+            <div class="dropdown-group">
+              <select class="dropdown size-dropdown">
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+              </select>
+              <select class="dropdown color-dropdown">
+                <option>Black</option>
+                <option>White</option>
+                <option>Red</option>
+                <option>Blue</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="summary">
+        <span class="free-delivery">Free Delivery</span>
+        <span class="total">Total : $18.00 USD</span>
+      </div>
+
+      <button class="add-to-cart">
+        <span class="plus-icon">+</span>
+        <span>Add to Cart</span>
+      </button>
+
+      <div class="powered-by">@ Powered by Pumper</div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

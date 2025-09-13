@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f8f9fa;
+    padding: 20px;
+    min-height: 100vh;
+  }
+  
+  .container {
+    max-width: 400px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  
+  .title {
+    color: #ff6b9d;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  
+  .pricing-option {
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    overflow: hidden;
+    position: relative;
+  }
+  
+  .pricing-option:hover {
+    border-color: #ff6b9d;
+    box-shadow: 0 2px 8px rgba(255, 107, 157, 0.15);
+  }
+  
+  .pricing-option.active {
+    border-color: #ff6b9d;
+    box-shadow: 0 4px 16px rgba(255, 107, 157, 0.2);
+    background: #FFF9FA;
+  }
+  
+  .pricing-header {
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.popular-pricing-header{
+      margin-top: 10px;    
+  }
+
+  .pricing-left-container{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .radio-btn {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #ff6b9d;
+    border-radius: 50%;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+  }
+  
+  .radio-btn.active::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: #ff6b9d;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  
+  .unit-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .unit-text {
+    font-weight: 600;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  
+  .discount-badge {
+    background: #FF6B82;
+    color: white;
+    width: 55px;
+    height: 17px;
+    border-radius: 1px;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    text-align: center;
+  }
+  
+  .popular-badge {
+    position: absolute;
+    top: -1px;
+    right: 16px;
+    background: #ff6b9d;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 0 0 8px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    z-index: 11;
+  }
+  
+  .pricing-right {
+    text-align: left;
+  }
+  
+  .current-price {
+    font-weight: 700;
+    color: #000000;
+    font-size: 16px;
+  }
+  
+  .original-price {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 12px;
+    margin-top: 2px;
+  }
+  
+  .standard-text {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+  
+  .expanded-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+  }
+  
+  .expanded-content.active {
+    max-height: 300px;
+    padding: 20px;
+  }
+  
+  .dropdown-row {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 16px;
+    margin-left: 25px;
+  }
+  
+  .dropdown-row:last-child {
+    margin-bottom: 0;
+  }
+
+  .dropdown-row-label-header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    padding-right: 20px;
+  }
+
+  .dropdown-row-label-header label{
+    font-weight: 400;
+    color: #000000;
+    min-width: 24px;
+    font-size: 9.94px;
+  }
+  
+  .dropdown-label {
+    font-weight: 500;
+    color: #000000;
+    min-width: 24px;
+    font-size: 14px;
+  }
+  
+  .dropdown-group {
+    display: flex;
+    gap: 12px;
+    flex: 1;
+    justify-content: flex-start;
+  }
+  
+  .dropdown {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: white;
+    font-size: 10.85px;
+    min-width: 80px;
+    cursor: pointer;
+    color: #000000;
+  }
+  
+  .dropdown:focus {
+    outline: none;
+    border-color: #ff6b9d;
+    box-shadow: 0 0 0 2px rgba(255, 107, 157, 0.1);
+  }
+  
+  .summary {
+    padding: 16px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .free-delivery {
+    color: #FF6B82;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 14px;
+  }
+  
+  .total {
+    font-weight: 700;
+    color: #000000;
+    font-size: 14px;
+  }
+  
+  .add-to-cart {
+    width: 100%;
+    background: #ff6b9d;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  .add-to-cart:hover {
+    background: #e55a87;
+  }
+  
+  .add-to-cart:active {
+    transform: translateY(1px);
+  }
+  
+  .plus-icon {
+    font-size: 18px;
+    font-weight: 400;
+  }
+  
+  .powered-by {
+    margin-top: 10px;
+    text-align: end;
+    font-weight: 400;
+    font-style: Italic;
+    font-size: 12px;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 480px) {
+    body {
+      padding: 10px;
+    }
+  
+    .container {
+      margin: 0;
+      border-radius: 8px;
+      padding: 20px;
+    }
+  
+    .pricing-header {
+      padding: 14px 16px;
+    }
+  
+    .dropdown-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+  
+    .dropdown-group {
+      width: 100%;
+      justify-content: flex-start;
+    }
+  
+    .dropdown {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+  
+  @media (max-width: 360px) {
+    .container {
+      padding: 16px;
+    }
+  
+    .unit-info {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+  
+    .pricing-right {
+      text-align: right;
+    }
+  
+    .dropdown-group {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .expanded-content.active {
+    animation: fadeIn 0.3s ease-out;
+  }
+  
