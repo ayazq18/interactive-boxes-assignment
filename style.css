@@ -15,27 +15,33 @@
     max-width: 400px;
     margin: 0 auto;
     background: white;
-    border-radius: 12px;
     padding: 24px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   }
   
   .header {
-    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
     margin-bottom: 24px;
-    padding-bottom: 8px;
-    border-bottom: 1px solid #f0f0f0;
   }
   
   .title {
-    color: #ff6b9d;
-    font-size: 18px;
-    font-weight: 600;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ff6f91;
+    white-space: nowrap;
+  }
+  
+  .line {
+    flex: 1;
+    height: 1px;
+    background-color: #ddd;
   }
   
   .pricing-option {
     border: 2px solid #e9ecef;
-    border-radius: 8px;
     margin-bottom: 12px;
     cursor: pointer;
     transition: all 0.3s ease;
@@ -139,13 +145,13 @@
   .current-price {
     font-weight: 700;
     color: #000000;
-    font-size: 16px;
+    font-size: 14px;
   }
   
   .original-price {
     color: #999;
     text-decoration: line-through;
-    font-size: 12px;
+    font-size: 10px;
     margin-top: 2px;
   }
   
@@ -183,9 +189,9 @@
   .dropdown-row-label-header{
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     gap: 70px;
-    padding-right: 20px;
+    margin-left: 55px;
   }
 
   .dropdown-row-label-header label{
